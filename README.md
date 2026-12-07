@@ -84,6 +84,9 @@ The notebook includes executed Python outputs. The supplied runner captures sequ
 
 ![Model comparison](results/model_errors.png)
 
+## What This Means
+More complex technology does not automatically produce better predictions. In this study, a simple regression model predicted cycling performance more accurately than a more complex random forest during the later evaluation period. However, a recent-performance average worked best during development. For a connected fitness company, the practical takeaway is to start with simple, understandable methods and test them over time before investing in more complex systems.
+
 ## Submission and version history
 Use this revised release in place of the earlier package. The [revised presentation](https://chatgpt.com/space/page_6b4318629d988191b8a8d119491a9d8c) can be exported as PPTX for Canvas. Add the actual GitHub URL before submission. No repository or Canvas changes were made automatically.
 If original data were committed to GitHub, replacing the current files does not remove earlier commits, copies or cached downloads. Review existing repository history and access before treating a published version as protected. Student authorship is separate from dataset ownership.
